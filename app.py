@@ -11,7 +11,7 @@ import streamlit as st
 
 # Load the trained model
 loaded_model = pickle.load(open(
-    'C:/Users/USER/OneDrive/Machine learning summative assessment og/crops_yield_model.pkl',
+    'crops_yield_model.pkl',
     'rb'
 ))
 
@@ -44,3 +44,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
